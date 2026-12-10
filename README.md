@@ -23,10 +23,12 @@ StepAway counts down in your menu bar while you work. When time is up, it covers
 ## Install
 
 1. Download `StepAway-1.0.zip` from the [latest release](../../releases/latest) and double-click it to unzip.
-2. Drag **StepAway** into your **Applications** folder.
+2. Open the **StepAway 1.0** folder and drag **StepAway** into your **Applications** folder.
 3. Open StepAway. macOS will say Apple could not verify it. Click **Done**, not **Move to Trash**.
 4. Go to **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to StepAway. Enter your password.
 5. Open StepAway again and confirm. A cup icon appears in your menu bar.
+
+You only need to do this once. If **Open Anyway** isn't there, open StepAway again, click **Done**, and look again.
 
 **Why the warning?** StepAway isn't notarized by Apple, which requires a paid developer account.
 
